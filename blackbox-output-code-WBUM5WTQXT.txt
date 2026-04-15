@@ -1,0 +1,5 @@
+1️⃣ AdMob App ID (ca-app-pub-xxxxxxxxxxxxxxxx~xxxxxxxxxx)
+2️⃣ Interstitial Ad Unit ID (ca-app-pub-xxxxxxxxxxxxxxxx/xxxxxxxxxx)
+3️⃣ Banner Ad Unit ID (اختياري)
+4️⃣ اسم التطبيق للـ Play Store
+5️⃣ Logo/Presplash صور (اختياري)
